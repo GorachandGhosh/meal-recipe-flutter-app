@@ -1,16 +1,62 @@
-# meal_recipe_app
+🍲 Meal Recipe App – Flutter Project
+📱 Overview
 
-A new Flutter project.
+Meal Recipe App is a category-based food recipe application built using Flutter and Dart.
+The app allows users to explore different cuisine categories and view detailed recipe information.
 
-## Getting Started
+🚀 Features
 
-This project is a starting point for a Flutter application.
+📂 Category-based meals (North Indian, Bengali, Chinese, Festival Special)
 
-A few resources to get you started if this is your first Flutter project:
+🖼️ Meal image display
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+📖 Detailed recipe screen:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Ingredients
+
+Step-by-step instructions
+
+Cooking time
+
+Affordability status
+
+❤️ Add to Favorites feature
+
+⭐ Dedicated Favorites screen
+
+🎨 Clean & responsive UI
+
+🛠️ Technologies Used
+
+Flutter
+
+Dart
+
+VS Code
+
+Git & GitHub
+
+📂 App Flow
+
+Category Screen →
+Meal List Screen →
+Meal Detail Screen →
+Favorites Screen
+
+💡 Learning Outcomes
+
+Multi-screen navigation
+
+State management
+
+UI design & layout structuring
+
+Dynamic data rendering
+
+Flutter routing system
+
+👨‍💻 Developer
+
+Gorachand Ghosh
+B.Tech CSD (Computer Science & Design)
+Flutter & Android Developer
